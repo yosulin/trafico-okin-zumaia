@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-01T01:01:08.551Z",
+  "actualizado": "2026-12-01T01:15:38.380Z",
   "muestras": {
     "zarautz": [
       {
@@ -388,6 +388,10 @@
       },
       {
         "t": 1796086868551,
+        "i": 0
+      },
+      {
+        "t": 1796087738380,
         "i": 0
       }
     ],
@@ -779,6 +783,10 @@
       {
         "t": 1796086868551,
         "i": 0
+      },
+      {
+        "t": 1796087738380,
+        "i": 0
       }
     ],
     "irun": [
@@ -1164,6 +1172,10 @@
       },
       {
         "t": 1796086868551,
+        "i": 0
+      },
+      {
+        "t": 1796087738380,
         "i": 0
       }
     ],
@@ -1555,6 +1567,10 @@
       {
         "t": 1796086868551,
         "i": 1
+      },
+      {
+        "t": 1796087738380,
+        "i": 0
       }
     ]
   },
@@ -1564,37 +1580,37 @@
       "travelTimeMin": 15,
       "delayMin": 0,
       "estadoIndex": 0,
-      "timestamp": 1796086868551
+      "timestamp": 1796087738380
     },
     "zarautz.meagas": {
       "travelTimeMin": 31,
       "delayMin": 0,
       "estadoIndex": 0,
-      "timestamp": 1796086868551
+      "timestamp": 1796087738380
     },
     "donostia.ap8": {
-      "travelTimeMin": 29,
+      "travelTimeMin": 30,
       "delayMin": 0,
       "estadoIndex": 0,
-      "timestamp": 1796086868551
+      "timestamp": 1796087738380
     },
     "donostia.n634": {
-      "travelTimeMin": 47,
+      "travelTimeMin": 49,
       "delayMin": 0,
       "estadoIndex": 0,
-      "timestamp": 1796086868551
+      "timestamp": 1796087738380
     },
     "eibar.ap8ap1": {
-      "travelTimeMin": 34,
-      "delayMin": 7,
-      "estadoIndex": 1,
-      "timestamp": 1796086868551
-    },
-    "irun.ap8": {
-      "travelTimeMin": 40,
+      "travelTimeMin": 27,
       "delayMin": 0,
       "estadoIndex": 0,
-      "timestamp": 1796086868551
+      "timestamp": 1796087738380
+    },
+    "irun.ap8": {
+      "travelTimeMin": 41,
+      "delayMin": 0,
+      "estadoIndex": 0,
+      "timestamp": 1796087738380
     }
   }
 }
