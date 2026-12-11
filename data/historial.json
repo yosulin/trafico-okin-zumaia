@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-11T22:01:05.634Z",
+  "actualizado": "2026-12-11T22:15:39.495Z",
   "muestras": {
     "zarautz": [
       {
@@ -388,6 +388,10 @@
       },
       {
         "t": 1797026465634,
+        "i": 0
+      },
+      {
+        "t": 1797027339495,
         "i": 0
       }
     ],
@@ -779,6 +783,10 @@
       {
         "t": 1797026465634,
         "i": 0
+      },
+      {
+        "t": 1797027339495,
+        "i": 0
       }
     ],
     "irun": [
@@ -1160,6 +1168,10 @@
       },
       {
         "t": 1797026465634,
+        "i": 0
+      },
+      {
+        "t": 1797027339495,
         "i": 0
       }
     ],
@@ -1551,6 +1563,10 @@
       {
         "t": 1797026465634,
         "i": 0
+      },
+      {
+        "t": 1797027339495,
+        "i": 0
       }
     ]
   },
@@ -1560,37 +1576,37 @@
       "travelTimeMin": 16,
       "delayMin": 0,
       "estadoIndex": 0,
-      "timestamp": 1797026465634
+      "timestamp": 1797027339495
     },
     "zarautz.meagas": {
-      "travelTimeMin": 33,
+      "travelTimeMin": 34,
       "delayMin": 0,
       "estadoIndex": 0,
-      "timestamp": 1797026465634
+      "timestamp": 1797027339495
     },
     "donostia.ap8": {
+      "travelTimeMin": 31,
+      "delayMin": 0,
+      "estadoIndex": 0,
+      "timestamp": 1797027339495
+    },
+    "donostia.n634": {
+      "travelTimeMin": 50,
+      "delayMin": 0,
+      "estadoIndex": 0,
+      "timestamp": 1797027339495
+    },
+    "eibar.ap8ap1": {
       "travelTimeMin": 29,
       "delayMin": 0,
       "estadoIndex": 0,
-      "timestamp": 1797026465634
-    },
-    "donostia.n634": {
-      "travelTimeMin": 48,
-      "delayMin": 0,
-      "estadoIndex": 0,
-      "timestamp": 1797026465634
-    },
-    "eibar.ap8ap1": {
-      "travelTimeMin": 26,
-      "delayMin": 0,
-      "estadoIndex": 0,
-      "timestamp": 1797026465634
+      "timestamp": 1797027339495
     },
     "irun.ap8": {
-      "travelTimeMin": 40,
+      "travelTimeMin": 41,
       "delayMin": 0,
       "estadoIndex": 0,
-      "timestamp": 1797026465634
+      "timestamp": 1797027339495
     }
   }
 }
