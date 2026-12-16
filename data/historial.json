@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-16T01:45:41.578Z",
+  "actualizado": "2026-12-16T02:01:01.624Z",
   "muestras": {
     "zarautz": [
       {
@@ -388,6 +388,10 @@
       },
       {
         "t": 1797385541578,
+        "i": 0
+      },
+      {
+        "t": 1797386461624,
         "i": 0
       }
     ],
@@ -779,17 +783,13 @@
       {
         "t": 1797385541578,
         "i": 0
+      },
+      {
+        "t": 1797386461624,
+        "i": 0
       }
     ],
     "irun": [
-      {
-        "t": 1797298254446,
-        "i": 0
-      },
-      {
-        "t": 1797299139982,
-        "i": 0
-      },
       {
         "t": 1797300064514,
         "i": 0
@@ -1172,6 +1172,10 @@
       },
       {
         "t": 1797384651802,
+        "i": 0
+      },
+      {
+        "t": 1797386461624,
         "i": 0
       }
     ],
@@ -1563,53 +1567,50 @@
       {
         "t": 1797385541578,
         "i": 0
-      }
-    ]
-  },
-  "ultimosFallos": {
-    "irun": [
+      },
       {
-        "ruta": "ap8",
-        "motivo": "HTTP 429 — {\"detailedError\":{\"code\":\"TooManyRequests\",\"message\":\"You have exceeded the permitted rate limit\"}}"
+        "t": 1797386461624,
+        "i": 0
       }
     ]
   },
+  "ultimosFallos": null,
   "estadoActual": {
     "zarautz.ap8": {
       "travelTimeMin": 15,
       "delayMin": 0,
       "estadoIndex": 0,
-      "timestamp": 1797385541578
+      "timestamp": 1797386461624
     },
     "zarautz.meagas": {
       "travelTimeMin": 31,
       "delayMin": 0,
       "estadoIndex": 0,
-      "timestamp": 1797385541578
+      "timestamp": 1797386461624
     },
     "donostia.ap8": {
       "travelTimeMin": 29,
       "delayMin": 0,
       "estadoIndex": 0,
-      "timestamp": 1797385541578
+      "timestamp": 1797386461624
     },
     "donostia.n634": {
-      "travelTimeMin": 47,
+      "travelTimeMin": 48,
       "delayMin": 0,
       "estadoIndex": 0,
-      "timestamp": 1797385541578
+      "timestamp": 1797386461624
     },
     "eibar.ap8ap1": {
       "travelTimeMin": 26,
       "delayMin": 0,
       "estadoIndex": 0,
-      "timestamp": 1797385541578
+      "timestamp": 1797386461624
     },
     "irun.ap8": {
-      "travelTimeMin": 40,
+      "travelTimeMin": 41,
       "delayMin": 0,
       "estadoIndex": 0,
-      "timestamp": 1797384651802
+      "timestamp": 1797386461624
     }
   }
 }
