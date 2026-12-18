@@ -1,15 +1,7 @@
 {
-  "actualizado": "2026-12-18T15:15:58.425Z",
+  "actualizado": "2026-12-18T15:30:58.459Z",
   "muestras": {
     "zarautz": [
-      {
-        "t": 1797520558715,
-        "i": 0
-      },
-      {
-        "t": 1797521457538,
-        "i": 0
-      },
       {
         "t": 1797521540588,
         "i": 0
@@ -408,19 +400,15 @@
       },
       {
         "t": 1797606958425,
+        "i": 0
+      },
+      {
+        "t": 1797607858459,
         "i": 0
       }
     ],
     "donostia": [
       {
-        "t": 1797520558715,
-        "i": 0
-      },
-      {
-        "t": 1797521457538,
-        "i": 0
-      },
-      {
         "t": 1797521540588,
         "i": 0
       },
@@ -818,19 +806,15 @@
       },
       {
         "t": 1797606958425,
+        "i": 0
+      },
+      {
+        "t": 1797607858459,
         "i": 0
       }
     ],
     "irun": [
       {
-        "t": 1797520558715,
-        "i": 0
-      },
-      {
-        "t": 1797521457538,
-        "i": 0
-      },
-      {
         "t": 1797521540588,
         "i": 0
       },
@@ -1221,17 +1205,13 @@
       {
         "t": 1797606958425,
         "i": 0
+      },
+      {
+        "t": 1797607858459,
+        "i": 0
       }
     ],
     "eibar": [
-      {
-        "t": 1797520558715,
-        "i": 0
-      },
-      {
-        "t": 1797521457538,
-        "i": 0
-      },
       {
         "t": 1797521540588,
         "i": 0
@@ -1630,6 +1610,10 @@
       },
       {
         "t": 1797606958425,
+        "i": 0
+      },
+      {
+        "t": 1797607858459,
         "i": 0
       }
     ]
@@ -1637,40 +1621,40 @@
   "ultimosFallos": null,
   "estadoActual": {
     "zarautz.ap8": {
-      "travelTimeMin": 17,
+      "travelTimeMin": 18,
       "delayMin": 0,
       "estadoIndex": 0,
-      "timestamp": 1797606958425
+      "timestamp": 1797607858459
     },
     "zarautz.meagas": {
       "travelTimeMin": 34,
       "delayMin": 0,
       "estadoIndex": 0,
-      "timestamp": 1797606958425
+      "timestamp": 1797607858459
     },
     "donostia.ap8": {
-      "travelTimeMin": 30,
+      "travelTimeMin": 31,
       "delayMin": 0,
       "estadoIndex": 0,
-      "timestamp": 1797606958425
+      "timestamp": 1797607858459
     },
     "donostia.n634": {
-      "travelTimeMin": 49,
+      "travelTimeMin": 50,
       "delayMin": 0,
       "estadoIndex": 0,
-      "timestamp": 1797606958425
+      "timestamp": 1797607858459
     },
     "eibar.ap8ap1": {
       "travelTimeMin": 28,
       "delayMin": 0,
       "estadoIndex": 0,
-      "timestamp": 1797606958425
+      "timestamp": 1797607858459
     },
     "irun.ap8": {
-      "travelTimeMin": 41,
+      "travelTimeMin": 42,
       "delayMin": 0,
       "estadoIndex": 0,
-      "timestamp": 1797606958425
+      "timestamp": 1797607858459
     }
   }
 }
