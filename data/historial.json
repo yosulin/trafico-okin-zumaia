@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-19T16:15:47.604Z",
+  "actualizado": "2026-12-19T16:31:05.447Z",
   "muestras": {
     "zarautz": [
       {
@@ -392,6 +392,10 @@
       },
       {
         "t": 1797696947604,
+        "i": 0
+      },
+      {
+        "t": 1797697865447,
         "i": 0
       }
     ],
@@ -787,6 +791,10 @@
       {
         "t": 1797696947604,
         "i": 0
+      },
+      {
+        "t": 1797697865447,
+        "i": 1
       }
     ],
     "irun": [
@@ -1181,6 +1189,10 @@
       {
         "t": 1797696947604,
         "i": 0
+      },
+      {
+        "t": 1797697865447,
+        "i": 1
       }
     ],
     "eibar": [
@@ -1575,6 +1587,10 @@
       {
         "t": 1797696947604,
         "i": 0
+      },
+      {
+        "t": 1797697865447,
+        "i": 0
       }
     ]
   },
@@ -1584,37 +1600,37 @@
       "travelTimeMin": 18,
       "delayMin": 0,
       "estadoIndex": 0,
-      "timestamp": 1797696947604
+      "timestamp": 1797697865447
     },
     "zarautz.meagas": {
       "travelTimeMin": 34,
       "delayMin": 0,
       "estadoIndex": 0,
-      "timestamp": 1797696947604
+      "timestamp": 1797697865447
     },
     "donostia.ap8": {
-      "travelTimeMin": 36,
-      "delayMin": 5,
-      "estadoIndex": 0,
-      "timestamp": 1797696947604
+      "travelTimeMin": 38,
+      "delayMin": 7,
+      "estadoIndex": 1,
+      "timestamp": 1797697865447
     },
     "donostia.n634": {
-      "travelTimeMin": 54,
-      "delayMin": 5,
-      "estadoIndex": 0,
-      "timestamp": 1797696947604
+      "travelTimeMin": 55,
+      "delayMin": 6,
+      "estadoIndex": 1,
+      "timestamp": 1797697865447
     },
     "eibar.ap8ap1": {
-      "travelTimeMin": 28,
+      "travelTimeMin": 27,
       "delayMin": 0,
       "estadoIndex": 0,
-      "timestamp": 1797696947604
+      "timestamp": 1797697865447
     },
     "irun.ap8": {
-      "travelTimeMin": 46,
-      "delayMin": 5,
-      "estadoIndex": 0,
-      "timestamp": 1797696947604
+      "travelTimeMin": 48,
+      "delayMin": 7,
+      "estadoIndex": 1,
+      "timestamp": 1797697865447
     }
   }
 }
