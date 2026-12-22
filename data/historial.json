@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-22T09:01:16.283Z",
+  "actualizado": "2026-12-22T09:15:55.063Z",
   "muestras": {
     "zarautz": [
       {
@@ -396,6 +396,10 @@
       },
       {
         "t": 1797930076283,
+        "i": 0
+      },
+      {
+        "t": 1797930955063,
         "i": 0
       }
     ],
@@ -795,6 +799,10 @@
       {
         "t": 1797930076283,
         "i": 0
+      },
+      {
+        "t": 1797930955063,
+        "i": 0
       }
     ],
     "irun": [
@@ -1188,6 +1196,10 @@
       },
       {
         "t": 1797930076283,
+        "i": 0
+      },
+      {
+        "t": 1797930955063,
         "i": 0
       }
     ],
@@ -1587,6 +1599,10 @@
       {
         "t": 1797930076283,
         "i": 0
+      },
+      {
+        "t": 1797930955063,
+        "i": 0
       }
     ]
   },
@@ -1596,37 +1612,37 @@
       "travelTimeMin": 18,
       "delayMin": 0,
       "estadoIndex": 0,
-      "timestamp": 1797930076283
+      "timestamp": 1797930955063
     },
     "zarautz.meagas": {
       "travelTimeMin": 34,
       "delayMin": 0,
       "estadoIndex": 0,
-      "timestamp": 1797930076283
+      "timestamp": 1797930955063
     },
     "donostia.ap8": {
-      "travelTimeMin": 30,
-      "delayMin": 0,
+      "travelTimeMin": 36,
+      "delayMin": 4,
       "estadoIndex": 0,
-      "timestamp": 1797930076283
+      "timestamp": 1797930955063
     },
     "donostia.n634": {
-      "travelTimeMin": 49,
-      "delayMin": 0,
+      "travelTimeMin": 55,
+      "delayMin": 4,
       "estadoIndex": 0,
-      "timestamp": 1797930076283
+      "timestamp": 1797930955063
     },
     "eibar.ap8ap1": {
-      "travelTimeMin": 28,
-      "delayMin": 0,
+      "travelTimeMin": 33,
+      "delayMin": 4,
       "estadoIndex": 0,
-      "timestamp": 1797930076283
+      "timestamp": 1797930955063
     },
     "irun.ap8": {
-      "travelTimeMin": 41,
-      "delayMin": 0,
+      "travelTimeMin": 46,
+      "delayMin": 4,
       "estadoIndex": 0,
-      "timestamp": 1797930076283
+      "timestamp": 1797930955063
     }
   }
 }
