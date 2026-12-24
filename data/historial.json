@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-24T14:38:38.109Z",
+  "actualizado": "2026-12-24T14:45:50.653Z",
   "muestras": {
     "zarautz": [
       {
@@ -404,6 +404,10 @@
       },
       {
         "t": 1798123118109,
+        "i": 0
+      },
+      {
+        "t": 1798123550653,
         "i": 0
       }
     ],
@@ -810,6 +814,10 @@
       },
       {
         "t": 1798123118109,
+        "i": 0
+      },
+      {
+        "t": 1798123550653,
         "i": 0
       }
     ],
@@ -1623,40 +1631,51 @@
       {
         "t": 1798123118109,
         "i": 0
+      },
+      {
+        "t": 1798123550653,
+        "i": 0
       }
     ]
   },
-  "ultimosFallos": null,
+  "ultimosFallos": {
+    "irun": [
+      {
+        "ruta": "ap8",
+        "motivo": "HTTP 429 — {\"detailedError\":{\"code\":\"TooManyRequests\",\"message\":\"You have exceeded the permitted rate limit\"}}"
+      }
+    ]
+  },
   "estadoActual": {
     "zarautz.ap8": {
       "travelTimeMin": 17,
       "delayMin": 0,
       "estadoIndex": 0,
-      "timestamp": 1798123118109
+      "timestamp": 1798123550653
     },
     "zarautz.meagas": {
-      "travelTimeMin": 32,
+      "travelTimeMin": 33,
       "delayMin": 0,
       "estadoIndex": 0,
-      "timestamp": 1798123118109
+      "timestamp": 1798123550653
     },
     "donostia.ap8": {
-      "travelTimeMin": 29,
+      "travelTimeMin": 30,
       "delayMin": 0,
       "estadoIndex": 0,
-      "timestamp": 1798123118109
+      "timestamp": 1798123550653
     },
     "donostia.n634": {
-      "travelTimeMin": 48,
+      "travelTimeMin": 49,
       "delayMin": 0,
       "estadoIndex": 0,
-      "timestamp": 1798123118109
+      "timestamp": 1798123550653
     },
     "eibar.ap8ap1": {
       "travelTimeMin": 27,
       "delayMin": 0,
       "estadoIndex": 0,
-      "timestamp": 1798123118109
+      "timestamp": 1798123550653
     },
     "irun.ap8": {
       "travelTimeMin": 40,
