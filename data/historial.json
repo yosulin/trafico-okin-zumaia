@@ -1,11 +1,7 @@
 {
-  "actualizado": "2026-12-25T00:15:48.638Z",
+  "actualizado": "2026-12-25T00:18:01.287Z",
   "muestras": {
     "zarautz": [
-      {
-        "t": 1798071350468,
-        "i": 0
-      },
       {
         "t": 1798072264495,
         "i": 0
@@ -404,15 +400,15 @@
       },
       {
         "t": 1798157748638,
+        "i": 0
+      },
+      {
+        "t": 1798157881287,
         "i": 0
       }
     ],
     "donostia": [
       {
-        "t": 1798071350468,
-        "i": 0
-      },
-      {
         "t": 1798072264495,
         "i": 0
       },
@@ -811,17 +807,13 @@
       {
         "t": 1798157748638,
         "i": 0
+      },
+      {
+        "t": 1798157881287,
+        "i": 0
       }
     ],
     "irun": [
-      {
-        "t": 1798070488610,
-        "i": 0
-      },
-      {
-        "t": 1798071350468,
-        "i": 0
-      },
       {
         "t": 1798072264495,
         "i": 0
@@ -1212,15 +1204,15 @@
       },
       {
         "t": 1798156877146,
+        "i": 0
+      },
+      {
+        "t": 1798157881287,
         "i": 0
       }
     ],
     "eibar": [
       {
-        "t": 1798071350468,
-        "i": 0
-      },
-      {
         "t": 1798072264495,
         "i": 0
       },
@@ -1619,53 +1611,50 @@
       {
         "t": 1798157748638,
         "i": 0
-      }
-    ]
-  },
-  "ultimosFallos": {
-    "irun": [
+      },
       {
-        "ruta": "ap8",
-        "motivo": "HTTP 429 — {\"detailedError\":{\"code\":\"TooManyRequests\",\"message\":\"You have exceeded the permitted rate limit\"}}"
+        "t": 1798157881287,
+        "i": 0
       }
     ]
   },
+  "ultimosFallos": null,
   "estadoActual": {
     "zarautz.ap8": {
       "travelTimeMin": 16,
       "delayMin": 0,
       "estadoIndex": 0,
-      "timestamp": 1798157748638
+      "timestamp": 1798157881287
     },
     "zarautz.meagas": {
       "travelTimeMin": 33,
       "delayMin": 0,
       "estadoIndex": 0,
-      "timestamp": 1798157748638
+      "timestamp": 1798157881287
     },
     "donostia.ap8": {
       "travelTimeMin": 29,
       "delayMin": 0,
       "estadoIndex": 0,
-      "timestamp": 1798157748638
+      "timestamp": 1798157881287
     },
     "donostia.n634": {
       "travelTimeMin": 48,
       "delayMin": 0,
       "estadoIndex": 0,
-      "timestamp": 1798157748638
+      "timestamp": 1798157881287
     },
     "eibar.ap8ap1": {
       "travelTimeMin": 27,
       "delayMin": 0,
       "estadoIndex": 0,
-      "timestamp": 1798157748638
+      "timestamp": 1798157881287
     },
     "irun.ap8": {
       "travelTimeMin": 40,
       "delayMin": 0,
       "estadoIndex": 0,
-      "timestamp": 1798156877146
+      "timestamp": 1798157881287
     }
   }
 }
