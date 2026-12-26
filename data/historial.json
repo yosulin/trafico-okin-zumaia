@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-26T11:01:14.564Z",
+  "actualizado": "2026-12-26T11:15:46.705Z",
   "muestras": {
     "zarautz": [
       {
@@ -400,6 +400,10 @@
       },
       {
         "t": 1798282874564,
+        "i": 0
+      },
+      {
+        "t": 1798283746705,
         "i": 0
       }
     ],
@@ -803,6 +807,10 @@
       {
         "t": 1798282874564,
         "i": 0
+      },
+      {
+        "t": 1798283746705,
+        "i": 0
       }
     ],
     "irun": [
@@ -1204,6 +1212,10 @@
       },
       {
         "t": 1798282874564,
+        "i": 0
+      },
+      {
+        "t": 1798283746705,
         "i": 0
       }
     ],
@@ -1607,46 +1619,50 @@
       {
         "t": 1798282874564,
         "i": 0
+      },
+      {
+        "t": 1798283746705,
+        "i": 0
       }
     ]
   },
   "ultimosFallos": null,
   "estadoActual": {
     "zarautz.ap8": {
-      "travelTimeMin": 18,
+      "travelTimeMin": 19,
       "delayMin": 0,
       "estadoIndex": 0,
-      "timestamp": 1798282874564
+      "timestamp": 1798283746705
     },
     "zarautz.meagas": {
-      "travelTimeMin": 33,
+      "travelTimeMin": 34,
       "delayMin": 0,
       "estadoIndex": 0,
-      "timestamp": 1798282874564
+      "timestamp": 1798283746705
     },
     "donostia.ap8": {
-      "travelTimeMin": 30,
-      "delayMin": 0,
+      "travelTimeMin": 33,
+      "delayMin": 1,
       "estadoIndex": 0,
-      "timestamp": 1798282874564
+      "timestamp": 1798283746705
     },
     "donostia.n634": {
-      "travelTimeMin": 49,
+      "travelTimeMin": 50,
       "delayMin": 0,
       "estadoIndex": 0,
-      "timestamp": 1798282874564
+      "timestamp": 1798283746705
     },
     "eibar.ap8ap1": {
       "travelTimeMin": 28,
       "delayMin": 0,
       "estadoIndex": 0,
-      "timestamp": 1798282874564
+      "timestamp": 1798283746705
     },
     "irun.ap8": {
-      "travelTimeMin": 41,
-      "delayMin": 0,
+      "travelTimeMin": 43,
+      "delayMin": 1,
       "estadoIndex": 0,
-      "timestamp": 1798282874564
+      "timestamp": 1798283746705
     }
   }
 }
